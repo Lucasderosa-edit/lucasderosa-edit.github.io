@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lucasderosa-edit.github.io/sitemap.xml
